@@ -8,7 +8,7 @@
   "server": {
     "ip": "TheChudletCommunity.aternos.me",
     "port": 22379,
-    "version": "26.3"
+    "version": "1.21.1"
   },
   "position": {
     "enabled": true,
