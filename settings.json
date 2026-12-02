@@ -6,9 +6,9 @@
     "type": "offline"
   },
   "server": {
-    "ip": "example.aternos.me",
-    "port": 92591,
-    "version": "1.21.1"
+    "ip": "TheChudletCommunity.aternos.me",
+    "port": 22379,
+    "version": "26.3"
   },
   "position": {
     "enabled": true,
